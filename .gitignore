@@ -25,6 +25,7 @@ Thumbs.db
 
 # Local tool config (may contain API keys, uncomment if so)
 # opencode.json
+opencode.json
 
 # Datasets
 data/
